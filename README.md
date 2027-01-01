@@ -27,4 +27,4 @@ Es werden ausschließlich neutrale, eigene Lerninhalte und öffentliche Quellen 
 
 ## Erste Lernmaterialien
 
-15 Themenordner mit jeweils einem Infoblatt, drei selbst erstellten Aufgaben und Lösungen (insgesamt 45 Aufgaben). Über die Fachübersichten gelangst du direkt zu den einzelnen Unterordnern.
+15 Themenordner mit Infoblättern, selbst erstellten Aufgaben und Lösungen (insgesamt 66 Aufgaben). Arbeitsschutz und PSA enthält 24 vertiefende Übungen; die übrigen 14 Themen enthalten je drei Einstiegsaufgaben. Über die Fachübersichten gelangst du direkt zu den einzelnen Unterordnern.

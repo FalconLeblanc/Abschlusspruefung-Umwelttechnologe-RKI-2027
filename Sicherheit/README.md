@@ -18,3 +18,5 @@ Weitere Lernzettel und Aufgaben werden schrittweise ergänzt.
 | Gefahrstoffe, Gase und Explosionsschutz | [Lesen](02-Gefahrstoffe-und-Gase/Infoblatt.md) | [Üben](02-Gefahrstoffe-und-Gase/Aufgaben.md) | [Kontrollieren](02-Gefahrstoffe-und-Gase/Loesungen.md) |
 | Schächte, Behälter und enge Räume | [Lesen](03-Enge-Raeume-und-Rettung/Infoblatt.md) | [Üben](03-Enge-Raeume-und-Rettung/Aufgaben.md) | [Kontrollieren](03-Enge-Raeume-und-Rettung/Loesungen.md) |
 | Hygiene, biologische und elektrische Gefährdungen | [Lesen](04-Hygiene-und-elektrische-Gefahren/Infoblatt.md) | [Üben](04-Hygiene-und-elektrische-Gefahren/Aufgaben.md) | [Kontrollieren](04-Hygiene-und-elektrische-Gefahren/Loesungen.md) |
+
+**Vertiefung:** [Arbeitsschutz und PSA – 24 Aufgaben](01-Arbeitsschutz-und-PSA/Aufgaben.md) mit [ausführlichem Infoblatt](01-Arbeitsschutz-und-PSA/Infoblatt.md) und [getrennten Lösungen](01-Arbeitsschutz-und-PSA/Loesungen.md).
