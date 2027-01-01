@@ -13,7 +13,7 @@ Lernsammlung für die Abschlussprüfung zum **Umwelttechnologen / zur Umwelttech
 [Prüfungsübersicht und praktische Prüfung](Pruefungsuebersicht.md): Teil 1 (20 %) und Arbeiten an Rohrleitungen oder Anlagen (40 %).
 
 ## Aufbau
-Jedes Fach hat ein eigenes Themenverzeichnis. Darunter liegen thematisch getrennte Lernbereiche mit Lernzielen, Quellen und geplanten Übungen. Die Themen dienen als Checkliste; noch nicht ausgearbeitete Lernzettel und Aufgaben sind entsprechend gekennzeichnet.
+Jedes Fach hat ein eigenes Themenverzeichnis. Darunter liegen eigenständige Themenordner mit Infoblättern, Übungsaufgaben und getrennten Lösungen. Die bereits bestehenden Lernziel-Checklisten ergänzen den Stoff. Dieses Material wird schrittweise ausgebaut.
 
 **Stand:** 1. Januar 2027. Die Sammlung ist eine unabhängige Lernhilfe, kein offizieller Prüfungskatalog oder eine Sammlung von Originalprüfungen. Rechtliche und technische Regelungen vor der Prüfung anhand aktueller Quellen prüfen.
 
@@ -24,3 +24,7 @@ Jedes Fach hat ein eigenes Themenverzeichnis. Darunter liegen thematisch getrenn
 - [IHK: WiSo-Prüfungsinhalte](https://www.ihk.de/blueprint/servlet/sihk24/pal/berufe-a-bis-z/pruefungsinhalte-im-fach-wirtschafts-und-sozialkunde-5177192)
 
 Es werden ausschließlich neutrale, eigene Lerninhalte und öffentliche Quellen veröffentlicht. Keine personenbezogenen Daten, internen Schulunterlagen oder urheberrechtlich geschützten Normtexte.
+
+## Erste Lernmaterialien
+
+15 Themenordner mit jeweils einem Infoblatt, drei selbst erstellten Aufgaben und Lösungen (insgesamt 45 Aufgaben). Über die Fachübersichten gelangst du direkt zu den einzelnen Unterordnern.
