@@ -12,7 +12,9 @@ Druckbare Lernsammlung für Umwelttechnologinnen und Umwelttechnologen für Rohr
 | [Verfahrenstechnik](Verfahrenstechnik/README.md) | 6 × 24 = 144 | 15 % | 90 min |
 | [Sicherheit](Sicherheit/README.md) | 4 × 24 = 96 | 15 % | 90 min |
 
-**360 eigene Übungsaufgaben in 15 Themenordnern**, jeweils mit Infoblatt und separater Lösung als PDF. Zusätzlich das [WBL-Originalblatt mit 128 Fragen](WBL/Wiederholung-WBL-Original.pdf) und die [ausgearbeiteten Antworten](WBL/Wiederholungsquiz-128-Loesungen.pdf). Die Fachordner enthalten weitere freigegebene Originalunterlagen und Lösungshilfen.
+**360 eigene Übungsaufgaben in 15 Themenordnern**, jeweils mit Infoblatt und separater Lösung als PDF. Zusätzlich das [WBL-Originalblatt mit 128 Fragen](WBL/Wiederholung-WBL-Original.pdf) und die [ausgearbeiteten Antworten](WBL/Wiederholungsquiz-128-Loesungen.pdf). Dazu das [Sozialversicherungs-Original mit 45 Aufgaben](WBL/03-Sozialversicherung/Originale/Wiederholung-Sozialversicherung-2026.pdf) mit [Musterlösungen](WBL/03-Sozialversicherung/Originale/Wiederholung-Sozialversicherung-Loesungen.pdf). Die Fachordner enthalten weitere freigegebene Originalunterlagen, Lösungshilfen und frühere Lernzettel.
+
+**Dateibestand: 73 PDFs und 5 originale editierbare Arbeitsblätter (DOCX).**
 
 [Prüfungsübersicht und praktische Prüfung](Pruefungsuebersicht.md): Teil 1 (20 %) und Arbeiten an Rohrleitungen oder Anlagen (40 %). Sicherheit muss in Teil 2 mindestens ausreichend sein.
 

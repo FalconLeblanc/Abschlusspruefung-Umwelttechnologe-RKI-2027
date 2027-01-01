@@ -12,18 +12,21 @@
 | Unternehmensformen und Existenzgründung | [Lesen](04-Unternehmensformen/Infoblatt.pdf) | [Üben](04-Unternehmensformen/Aufgaben.pdf) | [Kontrollieren](04-Unternehmensformen/Loesungen.pdf) |
 | Kostenrechnung und Wirtschaft | [Lesen](05-Kostenrechnung-und-Wirtschaft/Infoblatt.pdf) | [Üben](05-Kostenrechnung-und-Wirtschaft/Aufgaben.pdf) | [Kontrollieren](05-Kostenrechnung-und-Wirtschaft/Loesungen.pdf) |
 
-## WBL-Wiederholung – 128 Fragen
-- [Original-Arbeitsblatt (PDF)](Wiederholung-WBL-Original.pdf) – 128 Fragen, Originalstand; ältere Rechtsbegriffe werden in den Antworten aktualisiert.
-- [Ausführliche Lösungen zu allen 128 Originalfragen (PDF)](Wiederholungsquiz-128-Loesungen.pdf) – Nummerierung entspricht dem Original, Rechtsstand 1. Januar 2027.
-- [Zusätzlich: eigenständig formuliertes Wiederholungsquiz (PDF)](Wiederholungsquiz-128-Aufgaben.pdf)
+## Wiederholungsquiz und Originale
 
-## Freigegebene Arbeitsblätter und ergänzende Originalmaterialien
+| Material | Lösungen / Zusatz |
+|---|---|
+| [WBL Original-Arbeitsblatt, 128 Fragen (PDF)](Wiederholung-WBL-Original.pdf) | [Antworten mit Rechtsquellen (PDF)](Wiederholungsquiz-128-Loesungen.pdf) |
+| [Eigenständig formuliertes Wiederholungsquiz, 128 Fragen (PDF)](Wiederholungsquiz-128-Aufgaben.pdf) | [Gleiche Antwortnummern (PDF)](Wiederholungsquiz-128-Loesungen.pdf) |
+| [Sozialversicherung: Original-Wiederholung 2026, 45 Aufgaben (PDF)](03-Sozialversicherung/Originale/Wiederholung-Sozialversicherung-2026.pdf) | [Erklärte Antworten, Rechtsstand 2027 (PDF)](03-Sozialversicherung/Originale/Wiederholung-Sozialversicherung-Loesungen.pdf) |
+| [Selbstkosten: Original-Musterlösungen (PDF)](05-Kostenrechnung-und-Wirtschaft/Originale/Loesungen-Selbstkosten-Original.pdf) | Ergänzend zu den eigenen Kostenrechnungsaufgaben oben. |
 
-- [Wiederholung Sozialversicherung 2026 (PDF)](03-Sozialversicherung/Originale/Wiederholung-Sozialversicherung-2026.pdf)
-- [Loesungen Selbstkosten Original (PDF)](05-Kostenrechnung-und-Wirtschaft/Originale/Loesungen-Selbstkosten-Original.pdf)
+Die beiden Wiederholungsblätter haben ihren Originalstand behalten. Insbesondere Beitragssätze und Rechtsbegriffe können sich seit der Erstellung geändert haben. Die Antwortdateien erläutern den aktuellen Rechtsstand.
 
-Originale bleiben fachinhaltlich unverändert, sofern datenschutzrechtlich unbedenklich. Ältere Rechts- und Beitragswerte vor der Prüfung anhand aktueller Quellen abgleichen. Dateien mit „Lösungen“ können eine neu erstellte Lösungshilfe sein.
-
-Eigene Lernaufgaben, keine offiziellen Originalprüfungen. Rechtliche und technische Regelwerke in gültiger Fassung prüfen. Für reale Arbeiten gelten betriebliche Freigaben, Unterweisungen und fachkundige Beurteilungen.
+## Frühere Lernzettel als PDFs
+- [Tarifrecht und Arbeitskampf – Klausur-Lernzettel](02-Tarifrecht-und-Mitbestimmung/WBL-Klausur-Lernzettel-Tarifrecht.pdf)
+- [Betriebsrat und BetrVG – Falltraining](02-Tarifrecht-und-Mitbestimmung/Betriebsrat-BetrVG-Falltraining.pdf)
+- [GmbH – Haftung und Gewinnverteilung](04-Unternehmensformen/GmbH-Haftung-Gewinnverteilung.pdf)
+- [BBiG – Rechte, Pflichten und Ausbildungsvertrag](01-Ausbildung-und-Arbeitsrecht/BBiG-Rechte-Pflichten-Ausbildungsvertrag.pdf)
 
 [Zur Startseite](../README.md)
