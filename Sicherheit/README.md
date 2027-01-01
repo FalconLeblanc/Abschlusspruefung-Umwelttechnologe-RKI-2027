@@ -1,22 +1,16 @@
-# Sicherheit und Gesundheitsschutz
+# Arbeitssicherheit und Gesundheitsschutz
 
-15 % Gesamtnote, 90 Minuten. **Dieser Prüfungsbereich muss mindestens ausreichend bestanden werden.** [§ 13](https://www.gesetze-im-internet.de/rohrindutechausbv/__13.html), [§ 15](https://www.gesetze-im-internet.de/rohrindutechausbv/__15.html).
+15 % der Gesamtnote, 90 Minuten schriftlich. Dieser Bereich muss für das Bestehen mindestens ausreichend bewertet werden. [§§ 13 und 15](https://www.gesetze-im-internet.de/rohrindutechausbv/__15.html).
 
-- [Arbeitsschutz und elektrische Gefahren](01-Arbeitsschutz.md)
-- [Gefahrstoffe, Gase, Brand- und Explosionsschutz](02-Gefahrstoffe-und-Gase.md)
-- [Enge Räume, Hygiene und Rettung](03-Enge-Raeume-und-Hygiene.md)
+## Themen – jeweils 24 Übungsaufgaben
 
-Lernstoff orientiert sich an Gefährdungen, Schutzmaßnahmen, begründeter PSA-Auswahl und Hygiene. Für reale Arbeiten gelten die betriebliche Gefährdungsbeurteilung, Freigaben, Unterweisung und gültige Regelwerke; Lernnotizen ersetzen keine Arbeitsanweisung.
-
-Weitere Lernzettel und Aufgaben werden schrittweise ergänzt.
-
-## Themen-Unterordner
-
-| Thema | Infoblatt | Aufgaben | Lösungen |
+| Thema | Infoblatt (PDF) | Aufgaben (PDF) | Lösungen (PDF) |
 |---|---|---|---|
-| Arbeitsschutz und PSA | [Lesen](01-Arbeitsschutz-und-PSA/Infoblatt.md) | [Üben](01-Arbeitsschutz-und-PSA/Aufgaben.md) | [Kontrollieren](01-Arbeitsschutz-und-PSA/Loesungen.md) |
-| Gefahrstoffe, Gase und Explosionsschutz | [Lesen](02-Gefahrstoffe-und-Gase/Infoblatt.md) | [Üben](02-Gefahrstoffe-und-Gase/Aufgaben.md) | [Kontrollieren](02-Gefahrstoffe-und-Gase/Loesungen.md) |
-| Schächte, Behälter und enge Räume | [Lesen](03-Enge-Raeume-und-Rettung/Infoblatt.md) | [Üben](03-Enge-Raeume-und-Rettung/Aufgaben.md) | [Kontrollieren](03-Enge-Raeume-und-Rettung/Loesungen.md) |
-| Hygiene, biologische und elektrische Gefährdungen | [Lesen](04-Hygiene-und-elektrische-Gefahren/Infoblatt.md) | [Üben](04-Hygiene-und-elektrische-Gefahren/Aufgaben.md) | [Kontrollieren](04-Hygiene-und-elektrische-Gefahren/Loesungen.md) |
+| Arbeitsschutz und PSA | [Lesen](01-Arbeitsschutz-und-PSA/Infoblatt.pdf) | [Üben](01-Arbeitsschutz-und-PSA/Aufgaben.pdf) | [Kontrollieren](01-Arbeitsschutz-und-PSA/Loesungen.pdf) |
+| Gefahrstoffe, Gase, Explosionsschutz | [Lesen](02-Gefahrstoffe-und-Gase/Infoblatt.pdf) | [Üben](02-Gefahrstoffe-und-Gase/Aufgaben.pdf) | [Kontrollieren](02-Gefahrstoffe-und-Gase/Loesungen.pdf) |
+| Enge Räume und Rettung | [Lesen](03-Enge-Raeume-und-Rettung/Infoblatt.pdf) | [Üben](03-Enge-Raeume-und-Rettung/Aufgaben.pdf) | [Kontrollieren](03-Enge-Raeume-und-Rettung/Loesungen.pdf) |
+| Hygiene und elektrische Gefährdungen | [Lesen](04-Hygiene-und-elektrische-Gefahren/Infoblatt.pdf) | [Üben](04-Hygiene-und-elektrische-Gefahren/Aufgaben.pdf) | [Kontrollieren](04-Hygiene-und-elektrische-Gefahren/Loesungen.pdf) |
 
-**Vertiefung:** [Arbeitsschutz und PSA – 24 Aufgaben](01-Arbeitsschutz-und-PSA/Aufgaben.md) mit [ausführlichem Infoblatt](01-Arbeitsschutz-und-PSA/Infoblatt.md) und [getrennten Lösungen](01-Arbeitsschutz-und-PSA/Loesungen.md).
+Eigene Lernaufgaben, keine offiziellen Originalprüfungen. Rechtliche und technische Regelwerke in gültiger Fassung prüfen. Für reale Arbeiten gelten betriebliche Freigaben, Unterweisungen und fachkundige Beurteilungen.
+
+[Zur Startseite](../README.md)
